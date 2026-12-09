@@ -1,20 +1,20 @@
 {
-  "name": "wordfreq",
-  "package": "wordfreq",
-  "version": "1.0.0",
-  "title": "مكتبة wordfreq — مكتبة wordfreq للغة APL للغة APL",
-  "description": "مكتبة wordfreq للغة APL. كلمات عربية للغة APL تلف حزمة wordfreq.",
-  "entry": "wordfreq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wordfreq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wordfreq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wordfreq"
+ "name": "wordfreq",
+ "package": "wordfreq",
+ "version": "1.0.0",
+ "title": "مكتبة wordfreq للغة APL",
+ "description": "مكتبة wordfreq للغة APL. كلمات عربية للغة APL تلف حزمة wordfreq.",
+ "entry": "wordfreq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wordfreq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wordfreq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wordfreq"
 }
