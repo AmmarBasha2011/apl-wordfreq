@@ -3,7 +3,7 @@
  "package": "wordfreq",
  "version": "1.0.0",
  "title": "مكتبة wordfreq للغة APL",
- "description": "مكتبة wordfreq للغة APL. كلمات عربية للغة APL تلف حزمة wordfreq.",
+ "description": "قياس تكرار الكلمات في اللغات بأسماء عربية: المصادر والتطبيع.",
  "entry": "wordfreq_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
